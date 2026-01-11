@@ -1,0 +1,4 @@
+kind: namespace
+apiVersion: apps/v1
+metadata:
+  name: test-app

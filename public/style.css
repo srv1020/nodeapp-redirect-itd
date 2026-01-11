@@ -1,25 +1,88 @@
+/* Reset & base */
+* {
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
 body {
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #f7f7f7, #ececec);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     text-align: center;
 }
-#formBtn {
-    color: white;
-    background-color:coral;
-    border: none;
-    border-radius: 2px;
-    padding: 0.25rem 1rem;
-    margin-top: 1rem;
-    cursor: pointer;
-    font-size: 1rem;
-}
 
-form {
-    border: 2px solid grey;
-    display: inline-block;
-    padding: 2rem;
-    border-radius: 0.5rem;
-    text-align: left;
-}
-
-.field {
+/* Headings */
+h1 {
     margin-bottom: 0.5rem;
+    color: #222;
+}
+
+p {
+    margin-bottom: 1.5rem;
+    color: #555;
+}
+
+/* Form card */
+form {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    padding: 2rem 2.5rem;
+    border-radius: 0.75rem;
+    text-align: left;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 360px;
+}
+
+/* Fields */
+.field {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 0.4rem;
+    font-size: 0.95rem;
+}
+
+input:focus {
+    outline: none;
+    border-color: coral;
+    box-shadow: 0 0 0 2px rgba(255, 127, 80, 0.25);
+}
+
+/* Button */
+button {
+    width: 100%;
+    margin-top: 1rem;
+    padding: 0.6rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    background-color: coral;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background-color: #ff6a3d;
+}
+
+button:active {
+    transform: scale(0.98);
 }

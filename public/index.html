@@ -7,26 +7,28 @@
     <title>Home Page</title>
 </head>
 <body>
-    <h1>Hi student, Welcome to XYZ University!</h1>
+
+    <h1>Hi student, Welcome to ITD University!</h1>
     <p>You can sign up to the platform to access all important notes & lectures.</p>
 
-    <form action="/addUser" method="POST" target="_blank" id="signupForm">
+    <form action="/addUser" method="POST">
         <div class="field">
-            <label for="email">Email: </label>
-            <input type="text" placeholder="jane@email.com" name="email">
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="jane@email.com" required>
         </div>
-        <div class="field">    
-        <label for="username">Username: </label>
-            <input type="text" placeholder="Jane Doe" name="username">
-        </div>
-        <div class="field">
-            <label for="password">Password: </label>
-            <input type="password" placeholder="password" name="password">
-        </div>
-        
-        <button id="formBtn">Create Account</button>
-        
-    </form>
-</body>
 
+        <div class="field">
+            <label>Username:</label>
+            <input type="text" name="username" placeholder="Jane Doe" required>
+        </div>
+
+        <div class="field">
+            <label>Password:</label>
+            <input type="password" name="password" placeholder="password" required>
+        </div>
+
+        <button type="submit">Create Account</button>
+    </form>
+
+</body>
 </html>

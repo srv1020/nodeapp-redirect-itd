@@ -1,0 +1,10 @@
+apiVersion: apps/v1
+kind: configmap 
+metadata:
+  name: node-app-configmap
+  namespace: test-app
+data: 
+   MONGO_INITDB_DATABASE: theDeva-db
+   MONGO_HOST: mongo-service
+   MONGO_PORT: "27017"
+   
